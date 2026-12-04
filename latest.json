@@ -1,0 +1,56 @@
+{
+  "id": "2026-12-03",
+  "headline": "Traffic still leads. A pothole was packed with mud. Metro hits day 696.",
+  "volume": "Low. Specific hazards, not a city-wide spike. A Cyberabad essay and the metro post carried the reach.",
+  "themes": [
+    {
+      "id": "traffic",
+      "title": "Traffic management on the IT corridor",
+      "summary": "The strongest post treated Cyberabad congestion as a city problem, not an IT footnote: shops and offices have outgrown the roads from Gachibowli to Madhapur. At TGPA circle, police were blamed for holding nearly half a kilometre that the volume did not need.",
+      "intensity": "high",
+      "places": ["Gachibowli", "Madhapur", "TGPA circle", "Cyberabad"],
+      "examples": [
+        {"handle": "@SitaramDhulipa1", "quote": "Congestion is citizen-wide. Commercial frontage has outrun the roads."},
+        {"handle": "@rajeshveera_k", "quote": "Nearly half a kilometre at TGPA circle was created by the police."}
+      ]
+    },
+    {
+      "id": "metro",
+      "title": "Metro still stuck at 69 km",
+      "summary": "Day 696: 9 years, 69 km open, 94.2 crore passengers, no new kilometre under construction. Phase-II is 122.9 km, still without a tender.",
+      "intensity": "medium",
+      "places": ["Hyderabad Metro", "Phase 2"],
+      "examples": [
+        {"handle": "@sampath6556", "quote": "Day 696. 69 km, zero new km. Phase-II still waiting."}
+      ]
+    },
+    {
+      "id": "roads",
+      "title": "Mud patches, a halved road, a spilling drain",
+      "summary": "Neredmet pothole filled with red mud. Ward 142 road still 12.5 feet on day 32. DLF Street drain overflowing.",
+      "intensity": "medium",
+      "places": ["Neredmet", "Secunderabad Ward 142", "DLF Street, Gachibowli"],
+      "examples": [
+        {"handle": "@RobinZaccheus", "quote": "Neredmet pothole packed with red mud."},
+        {"handle": "@Hyd_Citizenn", "quote": "Day 32. Ward 142 road still 12.5 feet."}
+      ]
+    },
+    {
+      "id": "sanitation",
+      "title": "Old sewers and a dengue death",
+      "summary": "Boudha Nagar, day 162, still on 20-year-old sewer lines. In Chalnawadi a child died of dengue; the family says poor sanitation played a part. That is an allegation, not a completed inquiry.",
+      "intensity": "medium",
+      "places": ["Boudha Nagar", "Chalnawadi"],
+      "examples": [
+        {"handle": "@Hyd_Citizenn", "quote": "Day 162. Two years of asking for new sewer lines."}
+      ]
+    }
+  ],
+  "drafts": [
+    {"id": "a1", "posted": false, "text": "Cyberabad traffic is a city problem, not an IT footnote. Commercial buildings have outrun the roads from Gachibowli to Madhapur. @CYBTRAFFIC @GHMCOnline @HMDA_HYD cap new frontage and run feeder buses."},
+    {"id": "a4", "posted": false, "text": "Day 696. Hyderabad Metro: 9 years, 69 km open, 94.2 crore passengers, zero new km under construction. Phase-II is 122.9 km, still unbuilt. @TelanganaCMO @AshwiniVaishnaw @HMRLHydmetro"},
+    {"id": "a7", "posted": false, "text": "Neredmet: a deep pothole was filled with red mud, not asphalt. Loose gravel is throwing two-wheelers. @GHMCOnline @MCMalkajgiri barricade it and lay a proper patch today."},
+    {"id": "a8", "posted": false, "text": "Secunderabad Ward 142, day 32. A storm drain cut a 40 ft road to 12.5 ft. Still no inspection. @GHMCOnline @ZC_Secunderabad @TelanganaCMO restore the width."},
+    {"id": "a10", "posted": false, "text": "Boudha Nagar, day 162. Residents have asked two years for new sewer lines. The pipes in use are about 20 years old. @MDHMWSSB @TelanganaCMO"}
+  ]
+}
