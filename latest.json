@@ -1,48 +1,26 @@
 {
-  "id": "2026-12-05",
-  "headline": "Quiet Saturday: weekend metro crush and road complaints",
-  "volume": "Low volume day. Standing issues (metro at 69 km, IT-corridor peak pattern, monsoon drains) unchanged. Scattered citizen posts on metro overcrowding and road conditions.",
+  "id": "2026-12-06",
+  "headline": "Quiet Sunday: isolated traffic delay report",
+  "volume": "Low volume day. Standing issues (metro at 69 km, IT-corridor peak pattern, monsoon drains) unchanged. One isolated citizen report of multi-hour traffic delay.",
   "themes": [
     {
-      "id": "metro-weekend",
-      "title": "Weekend metro overcrowding",
-      "summary": "One resident reported Hyderabad metro remaining jam-packed on a Saturday, contrasting with easier weekend travel in Bengaluru.",
+      "id": "traffic-delay",
+      "title": "Isolated traffic delay report",
+      "summary": "One resident reported spending five hours on the road for a half-hour work task due to Hyderabad traffic.",
       "intensity": "low",
-      "places": ["Hyderabad Metro"],
+      "places": ["Hyderabad"],
       "examples": [
         {
-          "handle": "@AkhileshSingar5",
-          "quote": "Hyderabad metro was jam packed even on saturday 😲 ... But in HYD😭😭😭😭"
-        }
-      ]
-    },
-    {
-      "id": "roads-cyberabad",
-      "title": "Alleged road neglect in Cyberabad",
-      "summary": "Citizens allege persistent dust, potholes, missing footpaths and encroachments. One post claims traffic police fine users for conditions they do not fix.",
-      "intensity": "low",
-      "places": ["Cyberabad"],
-      "examples": [
-        {
-          "handle": "@SivaKri12847581",
-          "quote": "you go to any of the area in cyberabad we don’t see any road without dust or pothole or footpaths Everywhere encroachments and govt is not taking any measures"
-        },
-        {
-          "handle": "@RaviBopparaju",
-          "quote": "Hyderabad traffic police have turned broken roads into a revenue racket. ... They fine the public for the chaos they refuse to fix."
+          "handle": "@ddlovesgg",
+          "quote": "fck this hyd traffic 😭 for a half an hr work I was on the road for 5 hrs 😭"
         }
       ]
     }
   ],
   "drafts": [
     {
-      "id": "metro-draft",
-      "text": "@TelanganaCMO Weekend metro still packed on Saturday, per resident report. Standing 69 km network capacity issues continue. #Hyderabad",
-      "posted": false
-    },
-    {
-      "id": "roads-draft",
-      "text": "@TelanganaCMO Allegations of dust, potholes, missing footpaths and encroachments in Cyberabad. Residents say traffic police fine without fixing roads. #Hyderabad",
+      "id": "traffic-draft",
+      "text": "@TelanganaCMO Resident reports 5 hours on road for 30-min work due to traffic. Standing IT-corridor peak pattern continues. #Hyderabad",
       "posted": false
     }
   ]
