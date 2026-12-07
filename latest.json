@@ -1,26 +1,44 @@
 {
-  "id": "2026-12-06",
-  "headline": "Quiet Sunday: isolated traffic delay report",
-  "volume": "Low volume day. Standing issues (metro at 69 km, IT-corridor peak pattern, monsoon drains) unchanged. One isolated citizen report of multi-hour traffic delay.",
+  "id": "2026-12-07",
+  "headline": "Quiet day: Cyberabad debris piles, Old City drain claims",
+  "volume": "Low volume day. Standing issues (metro at 69 km, IT-corridor peak pattern, monsoon drains) unchanged. Two isolated citizen reports.",
   "themes": [
     {
-      "id": "traffic-delay",
-      "title": "Isolated traffic delay report",
-      "summary": "One resident reported spending five hours on the road for a half-hour work task due to Hyderabad traffic.",
+      "id": "cyberabad-debris",
+      "title": "Debris piles in Cyberabad business district",
+      "summary": "Citizen account of construction debris and garbage continuing to pile up in the middle of the premier business district.",
       "intensity": "low",
-      "places": ["Hyderabad"],
+      "places": ["Cyberabad business district", "near IKEA"],
       "examples": [
         {
-          "handle": "@ddlovesgg",
-          "quote": "fck this hyd traffic 😭 for a half an hr work I was on the road for 5 hrs 😭"
+          "handle": "@HyderabadMojo",
+          "quote": "These lovely little mountains continue to grow in the middle of the business district! Basically construction debris from around being dumped here, with a gentle sprinkling of regular garbage."
+        }
+      ]
+    },
+    {
+      "id": "oldcity-drains",
+      "title": "Old City drain overflow allegations",
+      "summary": "Allegation that residents in Talabkatta and Bhawani Nagar reported drains overflowing for 15-20 days.",
+      "intensity": "low",
+      "places": ["Talabkatta", "Bhawani Nagar", "Old City"],
+      "examples": [
+        {
+          "handle": "@khalidnesss",
+          "quote": "residents of Talabkatta and Bhawani Nagar in the Old City told Hyderabad Mail their drains have overflowed for 15-20 days."
         }
       ]
     }
   ],
   "drafts": [
     {
-      "id": "traffic-draft",
-      "text": "@TelanganaCMO Resident reports 5 hours on road for 30-min work due to traffic. Standing IT-corridor peak pattern continues. #Hyderabad",
+      "id": "debris-draft",
+      "text": "@TelanganaCMO Construction debris and garbage piles growing in Cyberabad business district near IKEA. Citizen reports continue. #Hyderabad",
+      "posted": false
+    },
+    {
+      "id": "drains-draft",
+      "text": "@TelanganaCMO Allegation: residents in Talabkatta and Bhawani Nagar say drains overflowed for 15-20 days. #Hyderabad #OldCity",
       "posted": false
     }
   ]
