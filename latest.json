@@ -1,44 +1,44 @@
 {
-  "id": "2026-12-07",
-  "headline": "Quiet day: Cyberabad debris piles, Old City drain claims",
+  "id": "2026-12-08",
+  "headline": "Quiet day: abrupt stops in traffic, Hitec City road access",
   "volume": "Low volume day. Standing issues (metro at 69 km, IT-corridor peak pattern, monsoon drains) unchanged. Two isolated citizen reports.",
   "themes": [
     {
-      "id": "cyberabad-debris",
-      "title": "Debris piles in Cyberabad business district",
-      "summary": "Citizen account of construction debris and garbage continuing to pile up in the middle of the premier business district.",
+      "id": "traffic-abrupt-stops",
+      "title": "Abrupt stops by buses and autos",
+      "summary": "Citizen report of free lefts blocked and buses/autos stopping suddenly without indicators in Hyderabad traffic.",
       "intensity": "low",
-      "places": ["Cyberabad business district", "near IKEA"],
+      "places": ["Hyderabad"],
       "examples": [
         {
-          "handle": "@HyderabadMojo",
-          "quote": "These lovely little mountains continue to grow in the middle of the business district! Basically construction debris from around being dumped here, with a gentle sprinkling of regular garbage."
+          "handle": "@sidhu_sleazy",
+          "quote": "Free left ni block chestharu entra picha na kodakallara Bus lu , auto lu worst asal hyd traffic lo ekkada padithe akkada sudden ga aputharu, indicator lu kuda veyaru.."
         }
       ]
     },
     {
-      "id": "oldcity-drains",
-      "title": "Old City drain overflow allegations",
-      "summary": "Allegation that residents in Talabkatta and Bhawani Nagar reported drains overflowing for 15-20 days.",
+      "id": "hitec-road-access",
+      "title": "Request to keep Hitec City road open",
+      "summary": "Citizen request to keep a newly laid road open near Mindspace Hyderabad for access to Raidurg metro.",
       "intensity": "low",
-      "places": ["Talabkatta", "Bhawani Nagar", "Old City"],
+      "places": ["Hitec City", "Mindspace Hyderabad", "Raidurg metro"],
       "examples": [
         {
-          "handle": "@khalidnesss",
-          "quote": "residents of Talabkatta and Bhawani Nagar in the Old City told Hyderabad Mail their drains have overflowed for 15-20 days."
+          "handle": "@Maddyalps",
+          "quote": "pl keep the newly laid new road beside AWFIS bldg always open that leads to mindspace Hyderabad in Hitec city after crossing Cyient building. Helpful road to reach raidurg metro"
         }
       ]
     }
   ],
   "drafts": [
     {
-      "id": "debris-draft",
-      "text": "@TelanganaCMO Construction debris and garbage piles growing in Cyberabad business district near IKEA. Citizen reports continue. #Hyderabad",
+      "id": "traffic-draft",
+      "text": "@TelanganaCMO Citizen reports buses and autos stopping suddenly without indicators, blocking free lefts in Hyderabad traffic. #Hyderabad #Hydtraffic",
       "posted": false
     },
     {
-      "id": "drains-draft",
-      "text": "@TelanganaCMO Allegation: residents in Talabkatta and Bhawani Nagar say drains overflowed for 15-20 days. #Hyderabad #OldCity",
+      "id": "hitec-draft",
+      "text": "@TelanganaCMO Request to keep the new road near AWFIS/Mindspace Hitec City open for Raidurg metro access. #Hyderabad #HitecCity",
       "posted": false
     }
   ]
