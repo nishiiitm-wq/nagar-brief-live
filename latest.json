@@ -1,44 +1,44 @@
 {
-  "id": "2026-12-08",
-  "headline": "Quiet day: abrupt stops in traffic, Hitec City road access",
-  "volume": "Low volume day. Standing issues (metro at 69 km, IT-corridor peak pattern, monsoon drains) unchanged. Two isolated citizen reports.",
+  "id": "2026-12-09",
+  "headline": "Quiet day: dust on Miyapur-Bachupally roads, gridlocks near Hitex",
+  "volume": "Quiet day. Standing issues (metro at 69 km, IT-corridor peak pattern, monsoon drains) unchanged. Two isolated citizen reports.",
   "themes": [
     {
-      "id": "traffic-abrupt-stops",
-      "title": "Abrupt stops by buses and autos",
-      "summary": "Citizen report of free lefts blocked and buses/autos stopping suddenly without indicators in Hyderabad traffic.",
+      "id": "road-dust-miyapur",
+      "title": "Dust on Miyapur-Bachupally roads",
+      "summary": "Citizen describes Hyderabad roads as a nightmare with a lot of dust in the Miyapur-Bachupally area.",
       "intensity": "low",
-      "places": ["Hyderabad"],
+      "places": ["Miyapur", "Bachupally"],
       "examples": [
         {
-          "handle": "@sidhu_sleazy",
-          "quote": "Free left ni block chestharu entra picha na kodakallara Bus lu , auto lu worst asal hyd traffic lo ekkada padithe akkada sudden ga aputharu, indicator lu kuda veyaru.."
+          "handle": "@Gladiat45837705",
+          "quote": "True, Hyderabad roads has become a real nightmare for people these days. Lot of dust on the roads in Miyapur-Bachupally area roads"
         }
       ]
     },
     {
-      "id": "hitec-road-access",
-      "title": "Request to keep Hitec City road open",
-      "summary": "Citizen request to keep a newly laid road open near Mindspace Hyderabad for access to Raidurg metro.",
+      "id": "hitex-gridlocks",
+      "title": "Gridlock junctions near Hitex",
+      "summary": "Citizen notes five to seven gridlock junctions within a 10 km radius of Hitex, calling the city overhyped on infra compared to pre-Covid.",
       "intensity": "low",
-      "places": ["Hitec City", "Mindspace Hyderabad", "Raidurg metro"],
+      "places": ["Hitex"],
       "examples": [
         {
-          "handle": "@Maddyalps",
-          "quote": "pl keep the newly laid new road beside AWFIS bldg always open that leads to mindspace Hyderabad in Hitec city after crossing Cyient building. Helpful road to reach raidurg metro"
+          "handle": "@tempnirvana",
+          "quote": "Hyderabad is becoming an overhyped city for infra. It used to be good pre Covid. But now, it has five to seven gridlock junctions within a 10 km radius of Hitex."
         }
       ]
     }
   ],
   "drafts": [
     {
-      "id": "traffic-draft",
-      "text": "@TelanganaCMO Citizen reports buses and autos stopping suddenly without indicators, blocking free lefts in Hyderabad traffic. #Hyderabad #Hydtraffic",
+      "id": "dust-draft",
+      "text": "@TelanganaCMO Citizen reports Hyderabad roads as a nightmare with lots of dust in Miyapur-Bachupally area. #Hyderabad #HydRoads",
       "posted": false
     },
     {
-      "id": "hitec-draft",
-      "text": "@TelanganaCMO Request to keep the new road near AWFIS/Mindspace Hitec City open for Raidurg metro access. #Hyderabad #HitecCity",
+      "id": "gridlock-draft",
+      "text": "@TelanganaCMO Citizen flags five to seven gridlock junctions within 10 km of Hitex, calling Hyderabad overhyped on infra. #Hyderabad #Hitex #HydTraffic",
       "posted": false
     }
   ]
