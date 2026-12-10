@@ -1,44 +1,44 @@
 {
-  "id": "2026-12-09",
-  "headline": "Quiet day: dust on Miyapur-Bachupally roads, gridlocks near Hitex",
+  "id": "2026-12-10",
+  "headline": "Quiet day: road maintenance complaints and power cut allegations",
   "volume": "Quiet day. Standing issues (metro at 69 km, IT-corridor peak pattern, monsoon drains) unchanged. Two isolated citizen reports.",
   "themes": [
     {
-      "id": "road-dust-miyapur",
-      "title": "Dust on Miyapur-Bachupally roads",
-      "summary": "Citizen describes Hyderabad roads as a nightmare with a lot of dust in the Miyapur-Bachupally area.",
+      "id": "road-maintenance-traffic",
+      "title": "Road maintenance and traffic experience",
+      "summary": "Citizen reports road maintenance and cleanliness at their worst, with a terrible experience of traffic management, repetitive honking, and the roads.",
       "intensity": "low",
-      "places": ["Miyapur", "Bachupally"],
+      "places": ["Hyderabad"],
       "examples": [
         {
-          "handle": "@Gladiat45837705",
-          "quote": "True, Hyderabad roads has become a real nightmare for people these days. Lot of dust on the roads in Miyapur-Bachupally area roads"
+          "handle": "@Ak12Mr_",
+          "quote": "Road maintenance and cleanliness in Hyderabad are at their worst under the Congress government. I just went out for breakfast with friends, and we had a terrible experience with traffic management, repetitive honking, and the roads."
         }
       ]
     },
     {
-      "id": "hitex-gridlocks",
-      "title": "Gridlock junctions near Hitex",
-      "summary": "Citizen notes five to seven gridlock junctions within a 10 km radius of Hitex, calling the city overhyped on infra compared to pre-Covid.",
+      "id": "power-water-potholes",
+      "title": "Power cuts, water, and potholes allegations",
+      "summary": "Citizen alleges unlimited power cuts, bad water, and deep potholes since the new government took over.",
       "intensity": "low",
-      "places": ["Hitex"],
+      "places": ["Hyderabad"],
       "examples": [
         {
-          "handle": "@tempnirvana",
-          "quote": "Hyderabad is becoming an overhyped city for infra. It used to be good pre Covid. But now, it has five to seven gridlock junctions within a 10 km radius of Hitex."
+          "handle": "@Adarsh_B",
+          "quote": "Ever since the new government has come in the city, there has been unlimited power cuts. Also, bad water and deep potholes."
         }
       ]
     }
   ],
   "drafts": [
     {
-      "id": "dust-draft",
-      "text": "@TelanganaCMO Citizen reports Hyderabad roads as a nightmare with lots of dust in Miyapur-Bachupally area. #Hyderabad #HydRoads",
+      "id": "roads-draft",
+      "text": "@TelanganaCMO Resident reports road maintenance and cleanliness at their worst, with poor traffic management, repetitive honking, and bad roads in Hyderabad. #Hyderabad #HydRoads",
       "posted": false
     },
     {
-      "id": "gridlock-draft",
-      "text": "@TelanganaCMO Citizen flags five to seven gridlock junctions within 10 km of Hitex, calling Hyderabad overhyped on infra. #Hyderabad #Hitex #HydTraffic",
+      "id": "power-draft",
+      "text": "@TelanganaCMO Citizen alleges unlimited power cuts, bad water, and deep potholes in Hyderabad under the new government. #Hyderabad #HydPower",
       "posted": false
     }
   ]
