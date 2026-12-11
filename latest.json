@@ -1,44 +1,48 @@
 {
-  "id": "2026-12-10",
-  "headline": "Quiet day: road maintenance complaints and power cut allegations",
-  "volume": "Quiet day. Standing issues (metro at 69 km, IT-corridor peak pattern, monsoon drains) unchanged. Two isolated citizen reports.",
+  "id": "2026-12-11",
+  "headline": "Quiet day: Santosh Nagar drain overflow allegation and water supply reports",
+  "volume": "Quiet day. Standing issues (metro at 69 km, IT-corridor peak pattern, monsoon drains) unchanged. Two isolated citizen reports on drains and water.",
   "themes": [
     {
-      "id": "road-maintenance-traffic",
-      "title": "Road maintenance and traffic experience",
-      "summary": "Citizen reports road maintenance and cleanliness at their worst, with a terrible experience of traffic management, repetitive honking, and the roads.",
+      "id": "santosh-nagar-drain",
+      "title": "Stormwater drain overflow in Santosh Nagar",
+      "summary": "Citizen alleges a stormwater drain overflowing for about two weeks along Madannapet X Road to Santosh Nagar Main Road, with pipeline leaks under the steel bridge. Requested joint inspection and lasting fix from HMWSSB and GHMC.",
       "intensity": "low",
-      "places": ["Hyderabad"],
+      "places": ["Madannapet", "Santosh Nagar"],
       "examples": [
         {
-          "handle": "@Ak12Mr_",
-          "quote": "Road maintenance and cleanliness in Hyderabad are at their worst under the Congress government. I just went out for breakfast with friends, and we had a terrible experience with traffic management, repetitive honking, and the roads."
+          "handle": "@khalidnesss",
+          "quote": "On 7 December I wrote to the HMWSSB Managing Director, copying the GHMC Deputy Commissioner for Santosh Nagar Circle, about the stretch from Madannapet X Road to Santosh Nagar Main Road. Hyderabad Mail (4 Dec) reports a stormwater drain overflowing for about two weeks and pipeline leaks beneath the steel bridge."
         }
       ]
     },
     {
-      "id": "power-water-potholes",
-      "title": "Power cuts, water, and potholes allegations",
-      "summary": "Citizen alleges unlimited power cuts, bad water, and deep potholes since the new government took over.",
+      "id": "water-supply-drainage",
+      "title": "Persistent water supply and drainage issues",
+      "summary": "Residents in Hyderabad and nearby districts report persistent issues with water supply, drainage bottlenecks, and uneven water supply, prompting discussion on administrative response times.",
       "intensity": "low",
       "places": ["Hyderabad"],
       "examples": [
         {
-          "handle": "@Adarsh_B",
-          "quote": "Ever since the new government has come in the city, there has been unlimited power cuts. Also, bad water and deep potholes."
+          "handle": "@Sukkur__updates",
+          "quote": "Residents in Hyderabad and nearby districts report persistent issues with water supply and basic utilities, prompting discussion on whether closer administration would improve maintenance"
+        },
+        {
+          "handle": "@ayaatgul",
+          "quote": "In Hyderabad and nearby districts, residents deal with drainage bottlenecks, uneven water supply, and delayed civic works."
         }
       ]
     }
   ],
   "drafts": [
     {
-      "id": "roads-draft",
-      "text": "@TelanganaCMO Resident reports road maintenance and cleanliness at their worst, with poor traffic management, repetitive honking, and bad roads in Hyderabad. #Hyderabad #HydRoads",
+      "id": "drain-draft",
+      "text": "@TelanganaCMO Citizen alleges stormwater drain overflowing ~2 weeks on Madannapet X Rd to Santosh Nagar Main Rd, plus pipeline leaks. Requests joint HMWSSB/GHMC fix. #Hyderabad #HydDrains",
       "posted": false
     },
     {
-      "id": "power-draft",
-      "text": "@TelanganaCMO Citizen alleges unlimited power cuts, bad water, and deep potholes in Hyderabad under the new government. #Hyderabad #HydPower",
+      "id": "water-draft",
+      "text": "@TelanganaCMO Residents report persistent water supply issues, drainage bottlenecks and uneven supply in Hyderabad and nearby districts. #Hyderabad #HydWater",
       "posted": false
     }
   ]
