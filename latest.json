@@ -1,48 +1,44 @@
 {
-  "id": "2026-12-11",
-  "headline": "Quiet day: Santosh Nagar drain overflow allegation and water supply reports",
-  "volume": "Quiet day. Standing issues (metro at 69 km, IT-corridor peak pattern, monsoon drains) unchanged. Two isolated citizen reports on drains and water.",
+  "id": "2026-12-12",
+  "headline": "Quiet day: sewage clog near Chaitanyapuri and Kondapur night noise",
+  "volume": "Quiet day. Standing issues (metro at 69 km, IT-corridor peak pattern, monsoon drains) unchanged. Two isolated citizen reports on sewage and construction noise.",
   "themes": [
     {
-      "id": "santosh-nagar-drain",
-      "title": "Stormwater drain overflow in Santosh Nagar",
-      "summary": "Citizen alleges a stormwater drain overflowing for about two weeks along Madannapet X Road to Santosh Nagar Main Road, with pipeline leaks under the steel bridge. Requested joint inspection and lasting fix from HMWSSB and GHMC.",
+      "id": "sewage-gaddiannaram",
+      "title": "Sewage clogging near Chaitanyapuri metro",
+      "summary": "Citizen alleges sewage clogging right next to MMC zonal office near Chaitanyapuri metro station, beside Anjaneya Swamy temple in Krishnaveni Nagar, Gaddiannaram. Requests clearance to avoid inconvenience.",
       "intensity": "low",
-      "places": ["Madannapet", "Santosh Nagar"],
+      "places": ["Gaddiannaram", "Chaitanyapuri", "Krishnaveni Nagar"],
       "examples": [
         {
-          "handle": "@khalidnesss",
-          "quote": "On 7 December I wrote to the HMWSSB Managing Director, copying the GHMC Deputy Commissioner for Santosh Nagar Circle, about the stretch from Madannapet X Road to Santosh Nagar Main Road. Hyderabad Mail (4 Dec) reports a stormwater drain overflowing for about two weeks and pipeline leaks beneath the steel bridge."
+          "handle": "@sai_vikram",
+          "quote": "please help to clear this sewage clogging to avoid inconvenience. Location : right next to MMC zonal office near Chaitanyapuri metro station and beside anjaneya swamy temple , Krishnaveni nagar , gaddiannaram, Hyderabad ."
         }
       ]
     },
     {
-      "id": "water-supply-drainage",
-      "title": "Persistent water supply and drainage issues",
-      "summary": "Residents in Hyderabad and nearby districts report persistent issues with water supply, drainage bottlenecks, and uneven water supply, prompting discussion on administrative response times.",
+      "id": "kondapur-noise",
+      "title": "Night construction noise in Kondapur",
+      "summary": "Resident alleges construction work continuing through the full night in Kondapur, causing huge noise pollution, and questions if any authority is present or responding.",
       "intensity": "low",
-      "places": ["Hyderabad"],
+      "places": ["Kondapur"],
       "examples": [
         {
-          "handle": "@Sukkur__updates",
-          "quote": "Residents in Hyderabad and nearby districts report persistent issues with water supply and basic utilities, prompting discussion on whether closer administration would improve maintenance"
-        },
-        {
-          "handle": "@ayaatgul",
-          "quote": "In Hyderabad and nearby districts, residents deal with drainage bottlenecks, uneven water supply, and delayed civic works."
+          "handle": "@sabkuchtheek",
+          "quote": "Kondapur  - construction work going on full night ! is there any authority ?huge noise pollution ! #hyderabad #ghmc"
         }
       ]
     }
   ],
   "drafts": [
     {
-      "id": "drain-draft",
-      "text": "@TelanganaCMO Citizen alleges stormwater drain overflowing ~2 weeks on Madannapet X Rd to Santosh Nagar Main Rd, plus pipeline leaks. Requests joint HMWSSB/GHMC fix. #Hyderabad #HydDrains",
+      "id": "sewage-draft",
+      "text": "@TelanganaCMO Citizen alleges sewage clogging next to MMC zonal office near Chaitanyapuri metro, Krishnaveni Nagar, Gaddiannaram. Requests clearance. #Hyderabad #HydSewage",
       "posted": false
     },
     {
-      "id": "water-draft",
-      "text": "@TelanganaCMO Residents report persistent water supply issues, drainage bottlenecks and uneven supply in Hyderabad and nearby districts. #Hyderabad #HydWater",
+      "id": "noise-draft",
+      "text": "@TelanganaCMO Resident alleges construction work in Kondapur continuing full night with huge noise pollution. Questions if any authority is monitoring. #Hyderabad #HydNoise",
       "posted": false
     }
   ]
